@@ -1,0 +1,54 @@
+# =========================
+# Operating System Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Frontend (Next.js & Node)
+# =========================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.vercel/
+
+# Frontend Environment Variables (NEVER COMMIT THESE)
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# npm/yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# Backend (Python & FastAPI)
+# =========================
+# Byte-compiled / optimized / DLL files
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+
+# Virtual Environments
+backend/venv/
+backend/env/
+backend/.venv/
+
+# Backend Environment Variables (NEVER COMMIT THESE)
+backend/.env
+
+# Local Test Data & AI Outputs (Protecting user data)
+backend/reports/
+test_sales.csv
+*.csv
+*.xlsx
+*.xls
+*.pdf
+
+# Python tool caches
+backend/.pytest_cache/
+backend/.ruff_cache/
