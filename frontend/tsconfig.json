@@ -1,10 +1,6 @@
 {
   "compilerOptions": {
-    "baseUrl": ".",
-    "paths": {
-      "@components/*": ["./src/components/*"],
-      "@/*": ["./src/*"]
-    },
+    "target": "ES2017",
     "lib": [
       "dom",
       "dom.iterable",
@@ -16,9 +12,8 @@
     "noEmit": true,
     "incremental": true,
     "esModuleInterop": true,
-    "ignoreDeprecations": "6.0",
     "module": "esnext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "preserve",
@@ -26,7 +21,11 @@
       {
         "name": "next"
       }
-    ]
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@components/*": ["./src/components/*"]
+    }
   },
   "include": [
     "next-env.d.ts",
