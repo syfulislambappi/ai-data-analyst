@@ -22,7 +22,7 @@ app = FastAPI(
 # This is required so your Next.js frontend (running on a different port) can make requests here.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"], # Restrict this to your frontend URL
+    allow_origins=["http://localhost:3000", "https://ai-data-analyst-ten.vercel.app"], # Restrict this to your frontend URL
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
